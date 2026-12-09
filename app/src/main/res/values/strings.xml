@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">NU Ordering System</string>
+    <string name="nu_logo_desc">National University Logo</string>
+    <string name="app_heading">NU Ordering System</string>
+    <string name="welcome_subtitle">Welcome! Please login to continue.</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">LOGIN</string>
+    <string name="action_register">REGISTER</string>
+
+    <string name="title_registration">Registration</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_confirmation">Confirmation</string>
+    <string name="title_home">Home</string>
+
+    <string name="placeholder_username">Create a username</string>
+    <string name="placeholder_full_name">Enter your full name</string>
+    <string name="placeholder_address">House No., Street, Barangay, City</string>
+    <string name="placeholder_email">example@gmail.com</string>
+    <string name="placeholder_contact">09XXXXXXXXX</string>
+    <string name="placeholder_password">Create your password</string>
+    <string name="placeholder_confirm_password">Re-enter your password</string>
+
+    <string name="action_confirm">CONFIRM</string>
+    <string name="action_home">HOME</string>
+    <string name="action_back_login">Logout / Back to Login</string>
+</resources>

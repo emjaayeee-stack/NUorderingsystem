@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="nu_navy">#021F5A</color>
+    <color name="text_gray">#757575</color>
+    <color name="reg_blue">#4475C5</color>
+    <color name="reg_blue_dark">#2F5A9E</color>
+    <color name="reg_field_bg">#EDF3F5</color>
+    <color name="reg_field_border">#D5E0E5</color>
+    <color name="reg_text_dark">#1F2937</color>
+    <color name="error_red">#D32F2F</color>
+    <color name="success_green">#2E7D32</color>
+</resources>
